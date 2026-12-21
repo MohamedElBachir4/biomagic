@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BIO MAGIC | زيت الشعر الطبيعي</title>
+  <meta name="description" content="زيت BIO MAGIC الطبيعي للعناية بالشعر. 100 مل، الدفع عند الاستلام، والتوصيل لجميع الولايات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Cairo', 'system-ui', 'sans-serif'] },
+          colors: {
+            forest: '#1B3D30',
+            pine: '#2C5644',
+            leaf: '#E8F0E8',
+            cream: '#F6F1E6',
+            gold: '#B8893A',
+            ink: '#1A2420'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: auto; }
+    #orderForm { scroll-margin-top: 5.5rem; }
+    body { background: #F6F1E6; }
+    section[id] { scroll-margin-top: 5.25rem; }
+    @media (max-width: 767px) { body { padding-bottom: 5.5rem; } }
+    .btn { background: #B8893A; color: #fff; transition: background .2s, transform .15s; }
+    .btn:hover { background: #9d7430; }
+    .btn:active { transform: scale(.98); }
+    .field {
+      width: 100%;
+      border: 1px solid rgba(27,61,48,.16);
+      border-radius: .85rem;
+      padding: .8rem 1rem;
+      background: #fff;
+    }
+    .field:focus { border-color: #B8893A; outline: none; box-shadow: 0 0 0 4px rgba(184,137,58,.14); }
+    .field.bad { border-color: #b91c1c; }
+    .msg { color: #b91c1c; font-size: .8rem; margin-top: .25rem; display: none; }
+    .field.bad ~ .msg { display: block; }
+    .faq-item[open] .faq-icon { transform: rotate(45deg); }
+    :focus-visible { outline: 3px solid #B8893A; outline-offset: 2px; }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+
+  <div class="bg-forest text-cream text-center text-xs sm:text-sm py-2 px-4 font-bold">
+    الدفع عند الاستلام · توصيل 58 ولاية · 100 مل
+  </div>
+
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-forest/10">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#top" class="font-black text-forest tracking-wide text-lg">BIO MAGIC</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-forest/75">
+        <a href="#product">المنتج</a>
+        <a href="#benefits">الفوائد</a>
+        <a href="#reviews">آراء الزبائن</a>
+        <a href="#owner">صاحبة المنتج</a>
+        <a href="#orderForm">الطلب</a>
+      </nav>
+      <a href="#orderForm" class="btn rounded-full px-5 py-2 text-sm font-extrabold">اطلبي الآن</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-4 py-8 md:py-12 grid md:grid-cols-2 gap-8 items-center">
+      <div class="order-2 md:order-1 text-center md:text-right">
+        <h1 class="text-2xl md:text-4xl font-black text-forest leading-snug">زيت BIO MAGIC الطبيعي للشعر</h1>
+        <p class="mt-2 text-ink/70 font-bold">100 مل · 8 زيوت طبيعية · الدفع عند الاستلام</p>
+
+        <div class="mt-5 inline-flex items-end justify-center gap-2 rounded-2xl bg-forest px-6 py-4 text-cream shadow-lg">
+          <span class="text-sm font-bold text-cream/70 mb-1">السعر</span>
+          <span class="text-5xl font-black text-[#F0C14A] leading-none"><span data-price></span></span>
+          <span class="text-xl font-black text-[#F0C14A] mb-1">دج</span>
+        </div>
+
+        <a href="#orderForm" class="btn mt-5 inline-flex w-full sm:w-auto justify-center rounded-full px-10 py-4 text-lg font-extrabold">اطلبي الآن</a>
+      </div>
+
+      <div class="order-1 md:order-2">
+        <img src="hero.png" alt="زيت BIO MAGIC عناية متكاملة بالشعر" class="w-full rounded-[1.75rem] bg-white object-contain shadow-[0_20px_50px_-28px_rgba(27,61,48,.45)]" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- Key facts -->
+    <section class="bg-white border-y border-forest/10">
+      <div class="max-w-6xl mx-auto px-4 py-5 grid grid-cols-2 md:grid-cols-4 gap-3 text-center">
+        <div class="py-2"><p class="font-black text-forest">100% طبيعي</p></div>
+        <div class="py-2"><p class="font-black text-forest">8 زيوت</p></div>
+        <div class="py-2"><p class="font-black text-forest">الدفع عند الاستلام</p></div>
+        <div class="py-2"><p class="font-black text-forest">توصيل لكل الولايات</p></div>
+      </div>
+    </section>
+
+    <!-- Product photos -->
+    <section id="product" class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-2xl md:text-3xl font-black text-forest text-center">المنتج كما يصلك</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-5">
+        <img src="products.png" alt="منتجات BIO MAGIC مع كيس العلامة" class="w-full h-[28rem] object-cover rounded-[1.75rem]">
+        <img src="product.png" alt="زيت BIO MAGIC مع العلبة" class="w-full h-[28rem] object-contain rounded-[1.75rem] bg-white">
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="bg-white">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-2xl md:text-3xl font-black text-forest text-center">الفوائد</h2>
+        <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">
+          <article class="rounded-2xl bg-cream p-5 text-center">
+            <p class="text-2xl font-black text-gold">01</p>
+            <h3 class="mt-2 font-black text-forest">تقوية من الجذور</h3>
+          </article>
+          <article class="rounded-2xl bg-leaf p-5 text-center">
+            <p class="text-2xl font-black text-gold">02</p>
+            <h3 class="mt-2 font-black text-forest">الحد من التساقط</h3>
+          </article>
+          <article class="rounded-2xl bg-cream p-5 text-center">
+            <p class="text-2xl font-black text-gold">03</p>
+            <h3 class="mt-2 font-black text-forest">نمو وزيادة الطول</h3>
+          </article>
+          <article class="rounded-2xl bg-leaf p-5 text-center">
+            <p class="text-2xl font-black text-gold">04</p>
+            <h3 class="mt-2 font-black text-forest">تغذية وكثافة</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section id="ingredients" class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+      <img src="ingredients.png" alt="مكونات زيت BIO MAGIC" class="w-full rounded-[1.75rem]">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-black text-forest">أهم المكونات</h2>
+        <div class="mt-6 grid grid-cols-2 gap-2">
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">حبة البركة</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">إكليل الجبل</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">اللوز الحلو</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">الخروع</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">الفلفل الحلو</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">بذور البصل</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">الأرغان</div>
+          <div class="bg-white rounded-xl px-3 py-3 text-sm font-bold text-forest border border-forest/10">جوز الهند</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usage -->
+    <section id="usage" class="bg-forest text-cream">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-2xl md:text-3xl font-black text-center">طريقة الاستعمال</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-3">
+          <article class="rounded-2xl border border-white/10 p-5 text-center">
+            <p class="text-gold font-black">1</p>
+            <h3 class="mt-2 font-black">ضعي الزيت</h3>
+          </article>
+          <article class="rounded-2xl border border-white/10 p-5 text-center">
+            <p class="text-gold font-black">2</p>
+            <h3 class="mt-2 font-black">دلّكي بلطف</h3>
+          </article>
+          <article class="rounded-2xl border border-white/10 p-5 text-center">
+            <p class="text-gold font-black">3</p>
+            <h3 class="mt-2 font-black">اتركيه ثم اغسلي</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results visual -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+      <img src="results.png" alt="نتائج العناية بزيت BIO MAGIC" class="w-full rounded-[1.75rem] bg-white">
+    </section>
+
+    <!-- Customer reviews -->
+    <section id="reviews" class="bg-white">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-2xl md:text-3xl font-black text-forest text-center">آراء زبائننا</h2>
+        <div class="mt-8 grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
+          <img src="review-1.png" alt="رأي زبونة عن زيت BIO MAGIC" class="w-full rounded-[1.25rem] bg-cream">
+          <img src="review-2.png" alt="رسالة زبونة عن نتيجة زيت BIO MAGIC" class="w-full rounded-[1.25rem] bg-cream">
+          <img src="review-3.png" alt="تقييم زبونة بعد تجربة زيت BIO MAGIC" class="w-full rounded-[1.25rem] bg-cream">
+          <img src="review-4.png" alt="محادثة زبونة عن زيت BIO MAGIC" class="w-full rounded-[1.25rem] bg-cream">
+        </div>
+      </div>
+    </section>
+
+    <!-- Owner -->
+    <section id="owner" class="bg-cream">
+      <div class="max-w-6xl mx-auto px-4 py-12">
+        <p class="text-gold font-black text-center text-sm">BIO MAGIC</p>
+        <h2 class="mt-2 text-2xl md:text-3xl font-black text-forest text-center">صاحبة المنتج</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-4">
+          <img src="owner-1.png" alt="صاحبة BIO MAGIC مع المنتج" class="w-full h-[26rem] object-cover object-top rounded-[1.5rem]">
+          <img src="owner-3.jpg" alt="صاحبة BIO MAGIC في المتجر" class="w-full h-[26rem] object-cover object-top rounded-[1.5rem]">
+          <img src="owner-2.png" alt="صاحبة BIO MAGIC تحمل زيت الشعر" class="w-full h-[26rem] object-cover object-top rounded-[1.5rem]">
+        </div>
+      </div>
+    </section>
+
+    <!-- Order -->
+    <section id="order" class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-start">
+      <div class="order-2 md:order-1">
+        <h2 class="text-2xl md:text-3xl font-black text-forest">اطلبي الآن</h2>
+        <div class="mt-5 bg-white rounded-3xl p-5 border border-forest/10">
+          <div class="flex items-center justify-between gap-3">
+            <div>
+              <p class="font-black text-forest">BIO MAGIC</p>
+              <p class="text-sm text-ink/55">زيت الشعر · 100 مل</p>
+            </div>
+            <p class="text-2xl font-black text-gold whitespace-nowrap"><span data-price></span> دج</p>
+          </div>
+          <div class="mt-4 grid grid-cols-2 gap-2 text-sm font-bold text-forest">
+            <p class="bg-leaf rounded-xl px-3 py-2">الدفع عند الاستلام</p>
+            <p class="bg-leaf rounded-xl px-3 py-2">تأكيد عبر الهاتف</p>
+            <p class="bg-leaf rounded-xl px-3 py-2">توصيل للمنزل</p>
+            <p class="bg-leaf rounded-xl px-3 py-2">توصيل للمكتب</p>
+          </div>
+        </div>
+        <img src="product.png" alt="عبوة BIO MAGIC" class="mt-5 w-full rounded-[1.5rem] bg-white">
+      </div>
+
+      <form id="orderForm" class="order-1 md:order-2 bg-white rounded-[1.75rem] p-6 border border-forest/10 space-y-4" novalidate>
+        <h3 class="text-xl font-black text-forest text-center">نموذج الطلب</h3>
+
+        <div>
+          <label for="name" class="block font-bold mb-1">الاسم الكامل</label>
+          <input id="name" class="field" autocomplete="name" placeholder="الاسم الكامل">
+          <p class="msg">الرجاء إدخال الاسم الكامل</p>
+        </div>
+        <div>
+          <label for="phone" class="block font-bold mb-1">رقم الهاتف</label>
+          <input id="phone" type="tel" inputmode="numeric" maxlength="10" class="field" dir="ltr" style="text-align:right" autocomplete="tel" placeholder="05XXXXXXXX">
+          <p class="msg">رقم هاتف غير صحيح</p>
+        </div>
+        <div>
+          <label for="wilaya" class="block font-bold mb-1">الولاية</label>
+          <select id="wilaya" class="field"></select>
+          <p class="msg">اختاري الولاية</p>
+        </div>
+        <div>
+          <label for="commune" class="block font-bold mb-1">البلدية</label>
+          <select id="commune" class="field"><option value="">اختاري البلدية</option></select>
+          <input id="communeText" class="field hidden" placeholder="اسم البلدية">
+          <p class="msg">اختاري أو اكتبي البلدية</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="qty" class="block font-bold mb-1">الكمية</label>
+            <select id="qty" class="field">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </div>
+          <div>
+            <label for="delivery" class="block font-bold mb-1">التوصيل</label>
+            <select id="delivery" class="field">
+              <option value="home">للمنزل</option>
+              <option value="desk">للمكتب</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-4 space-y-2 text-sm">
+          <div class="flex justify-between"><span>المنتج</span><b><span id="sumPrice"></span> دج</b></div>
+          <div class="flex justify-between"><span>التوصيل</span><b id="sumShip"></b></div>
+          <div class="flex justify-between text-lg font-black text-forest border-t border-forest/15 pt-2">
+            <span>المجموع</span><span><span id="sumTotal"></span> دج</span>
+          </div>
+        </div>
+
+        <button class="btn w-full rounded-full py-4 text-lg font-extrabold">تأكيد الطلب</button>
+        <p id="success" class="hidden text-center bg-leaf text-forest rounded-2xl p-4 font-bold" role="status">
+          تم تسجيل طلبك. سنتصل بك قريباً.
+        </p>
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section class="max-w-3xl mx-auto px-4 pb-12">
+      <h2 class="text-2xl font-black text-forest text-center">أسئلة سريعة</h2>
+      <div class="mt-6 space-y-2">
+        <details class="faq-item bg-white rounded-2xl border border-forest/10 px-5 py-4">
+          <summary class="flex items-center justify-between cursor-pointer font-black text-forest list-none">
+            هل الدفع عند الاستلام؟
+            <span class="faq-icon text-gold text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-2 text-ink/70">نعم. تدفعين عند استلام الطلب.</p>
+        </details>
+        <details class="faq-item bg-white rounded-2xl border border-forest/10 px-5 py-4">
+          <summary class="flex items-center justify-between cursor-pointer font-black text-forest list-none">
+            هل التوصيل لكل الولايات؟
+            <span class="faq-icon text-gold text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-2 text-ink/70">نعم. للمنزل أو للمكتب.</p>
+        </details>
+        <details class="faq-item bg-white rounded-2xl border border-forest/10 px-5 py-4">
+          <summary class="flex items-center justify-between cursor-pointer font-black text-forest list-none">
+            ما حجم العبوة؟
+            <span class="faq-icon text-gold text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-2 text-ink/70">100 مل.</p>
+        </details>
+      </div>
+      <p class="mt-8 text-center text-xs text-ink/45">النتائج تختلف من شخص لآخر. © 2026 BIO MAGIC</p>
+    </section>
+  </main>
+
+  <div id="sticky" class="fixed bottom-0 inset-x-0 z-40 bg-cream/95 backdrop-blur border-t border-forest/10 p-3 transition-transform duration-300 translate-y-full md:hidden">
+    <a href="#orderForm" class="btn block text-center rounded-full py-3.5 font-extrabold">اطلبي الآن · <span data-price></span> دج</a>
+  </div>
+
+  <script>
+    // ====== عدّلي هنا ======
+    const PRICE = 1850;
+    const SHIP_HOME = 600;
+    const SHIP_DESK = 400;
+    const COMMUNES = {
+      "47 - غرداية": ["غرداية","بنورة","بونورة","العطف","القرارة","بريان","ضاية بن ضحوة","متليلي","زلفانة","سبسب","المنصورة","حاسي لفحل","حاسي القارة"]
+    };
+    // =======================
+
+    const WILAYAS = ["أدرار","الشلف","الأغواط","أم البواقي","باتنة","بجاية","بسكرة","بشار","البليدة","البويرة","تمنراست","تبسة","تلمسان","تيارت","تيزي وزو","الجزائر","الجلفة","جيجل","سطيف","سعيدة","سكيكدة","سيدي بلعباس","عنابة","قالمة","قسنطينة","المدية","مستغانم","المسيلة","معسكر","ورقلة","وهران","البيض","إليزي","برج بوعريريج","بومرداس","الطارف","تندوف","تيسمسيلت","الوادي","خنشلة","سوق أهراس","تيبازة","ميلة","عين الدفلى","النعامة","عين تموشنت","غرداية","غليزان","تيميمون","برج باجي مختار","أولاد جلال","بني عباس","عين صالح","عين قزّام","تقرت","جانت","المغير","المنيعة"];
+
+    const $ = id => document.getElementById(id);
+    const fmt = n => n.toLocaleString('fr-FR');
+
+    document.querySelectorAll('[data-price]').forEach(el => el.textContent = fmt(PRICE));
+    $('wilaya').innerHTML = '<option value="">اختاري الولاية</option>' +
+      WILAYAS.map((w, i) => `<option>${String(i + 1).padStart(2, '0')} - ${w}</option>`).join('');
+
+    function summary() {
+      const qty = Number($('qty').value) || 1;
+      const ship = $('delivery').value === 'home' ? SHIP_HOME : SHIP_DESK;
+      const product = PRICE * qty;
+      $('sumPrice').textContent = fmt(product);
+      $('sumShip').textContent = ship === 0 ? 'مجاني' : fmt(ship) + ' دج';
+      $('sumTotal').textContent = fmt(product + ship);
+      return product + ship;
+    }
+    ['qty', 'delivery'].forEach(id => $(id).addEventListener('change', summary));
+    summary();
+
+    function communeField() {
+      return COMMUNES[$('wilaya').value] ? $('commune') : $('communeText');
+    }
+    $('wilaya').addEventListener('change', () => {
+      const list = COMMUNES[$('wilaya').value];
+      $('commune').classList.toggle('hidden', !list);
+      $('communeText').classList.toggle('hidden', !!list);
+      $('commune').innerHTML = '<option value="">اختاري البلدية</option>' + (list || []).map(c => `<option>${c}</option>`).join('');
+      $('communeText').value = '';
+      $('commune').classList.remove('bad');
+      $('communeText').classList.remove('bad');
+    });
+    $('wilaya').dispatchEvent(new Event('change'));
+
+    const setBad = (el, bad) => el.classList.toggle('bad', bad);
+    ['name', 'phone', 'wilaya', 'commune', 'communeText'].forEach(id => {
+      $(id).addEventListener('input', () => setBad($(id), false));
+      $(id).addEventListener('change', () => setBad($(id), false));
+    });
+
+    $('orderForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const phone = $('phone').value.replace(/\s/g, '');
+      const communeEl = communeField();
+      const checks = [
+        [$('name'), $('name').value.trim().length < 3],
+        [$('phone'), !/^0[567]\d{8}$/.test(phone)],
+        [$('wilaya'), !$('wilaya').value],
+        [communeEl, !communeEl.value.trim()]
+      ];
+      checks.forEach(([el, bad]) => setBad(el, bad));
+      if (checks.some(c => c[1])) {
+        checks.find(c => c[1])[0].focus();
+        return;
+      }
+      const order = {
+        name: $('name').value.trim(),
+        phone,
+        wilaya: $('wilaya').value,
+        commune: communeEl.value.trim(),
+        qty: Number($('qty').value),
+        delivery: $('delivery').value,
+        total: summary()
+      };
+      console.log('ORDER', order);
+      $('success').classList.remove('hidden');
+      e.target.reset();
+      ['name', 'phone', 'wilaya', 'commune', 'communeText'].forEach(id => setBad($(id), false));
+      $('wilaya').dispatchEvent(new Event('change'));
+      summary();
+    });
+
+    const orderForm = $('orderForm');
+    function toggleSticky() {
+      const r = orderForm.getBoundingClientRect();
+      const visible = r.top < innerHeight && r.bottom > 80;
+      $('sticky').classList.toggle('translate-y-full', !(scrollY > 380 && !visible));
+    }
+
+    document.querySelectorAll('a[href="#orderForm"]').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        orderForm.scrollIntoView({ behavior: 'auto', block: 'start' });
+        history.replaceState(null, '', '#orderForm');
+      });
+    });
+    addEventListener('scroll', toggleSticky, { passive: true });
+    toggleSticky();
+  </script>
+</body>
+</html>
